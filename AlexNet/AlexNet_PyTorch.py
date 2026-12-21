@@ -2,6 +2,7 @@ import torch
 from torch import nn
 
 
+# AlexNet CNN architecture for 1000-class image classification
 class AlexNet(nn.Module):
     def __init__(self):
         super().__init__()
