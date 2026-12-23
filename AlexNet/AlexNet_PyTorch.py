@@ -2,6 +2,7 @@ import torch
 from torch import nn
 
 
+# AlexNet architecture expecting 227x227 RGB input images
 class AlexNet(nn.Module):
     def __init__(self):
         super().__init__()
