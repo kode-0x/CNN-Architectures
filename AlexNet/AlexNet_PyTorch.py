@@ -22,6 +22,7 @@ class AlexNet(nn.Module):
         )
         self.classifier = nn.Sequential(
             nn.Flatten(),
+            # Assumes (batch_size, 3, 227, 227) input so feature maps flatten to 256 * 6 * 6
             nn.Dropout(p=0.5),
             nn.Linear(256 * 6 * 6, 4096),
             nn.ReLU(inplace=True),
