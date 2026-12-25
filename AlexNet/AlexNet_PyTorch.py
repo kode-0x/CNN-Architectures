@@ -3,6 +3,8 @@ from torch import nn
 
 
 class AlexNet(nn.Module):
+    """AlexNet convolutional neural network architecture implementation."""
+
     def __init__(self):
         super().__init__()
         self.features = nn.Sequential(
