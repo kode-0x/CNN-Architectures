@@ -3,6 +3,7 @@ from torch import nn
 
 
 class AlexNet(nn.Module):
+    # AlexNet architecture as described in the 2012 ImageNet paper
     def __init__(self):
         super().__init__()
         self.features = nn.Sequential(
